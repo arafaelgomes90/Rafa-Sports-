@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="pt">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Rafa Sports — Catálogo</title>
+  <style>
+    :root{--bg:#0b0b0b;--accent:#c92a2a;--text:#f4f4f4}
+    body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto;background:var(--bg);color:var(--text)}
+    header{background:var(--accent);padding:14px 18px;display:flex;align-items:center;gap:12px}
+    header img{height:44px}
+    header h1{font-size:16px;margin:0}
+    main{padding:18px}
+    .intro{color:#ddd;margin-bottom:14px}
+    .club-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px}
+    .card{background:#111;padding:10px;border-radius:8px;display:flex;flex-direction:column;gap:8px;align-items:center}
+    .card img{max-width:100%;height:140px;object-fit:contain}
+    footer{padding:12px;text-align:center;color:#aaa;font-size:13px}
+    .logo-canto{position:fixed;right:12px;top:12px;opacity:.95;height:46px}
+  </style>
+</head>
+<body>
+  <header>
+    <img src="logo.png" alt="Rafa Sports logo" onerror="this.style.display='none'"/>
+    <h1>Rafa Sports — Catálogo (Versão demo)</h1>
+  </header>
+
+  <main>
+    <p class="intro">Catálogo organizado por clubes. Este é o ficheiro index principal — quando carregares as imagens (capa/logo e camisolas) elas aparecem aqui automaticamente.</p>
+
+    <section>
+      <h2 style="margin:8px 0;color:#fff">Exemplo — Sporting</h2>
+      <div class="club-grid">
+        <div class="card">
+          <img src="sporting_principal.jpg" alt="Sporting principal" />
+          <strong>Sporting — Principal</strong>
+          <span style="color:#bbb;font-size:13px">Personalização: nome / número</span>
+        </div>
+        <div class="card">
+          <img src="sporting_verdeagua.jpg" alt="Sporting verde água" />
+          <strong>Sporting — Verde Água</strong>
+        </div>
+        <div class="card">
+          <img src="sporting_stromp.jpg" alt="Sporting stromp" />
+          <strong>Sporting — Stromp</strong>
+        </div>
+      </div>
+    </section>
+
+    <p style="margin-top:18px;color:#aaa">Carrega mais imagens no repositório (Add file → Upload files) e usa nomes iguais aos usados nas tags <code>src</code> acima para aparecerem automaticamente.</p>
+  </main>
+
+  <footer>Rafa Sports • Catálogo — Demo</footer>
+</body>
+</html>
